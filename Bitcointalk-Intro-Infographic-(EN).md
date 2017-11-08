@@ -17,3 +17,7 @@ The BitBay project weaves together Smart Contracts, Multi-Sig technology, and Re
 
 The general concept behind Smart Contract technology was first conceived by Mr. Nick Szabo in the mid 1990's. Since that time, there have been many soft­ware engineers, theorists, and cryptographers working diligently to crack the code and find the best way to make this dream a reality. Fast forward 20 years, and individuals such as David Zimbeck, Peter Todd and others have begun to fulfill their dreams.
 These contracts are unbreakable, enforceable, and completely secure while simultaneously giving equal rights to both parties involved in them. This is the only non-violent two party solution to enforcing agreements in existence. The way it works is quite simple and was first debuted in David Zimbeck's BitHalo contracting software. Both parties make a good faith deposit before entering into the contract. This way, they must work together and it is absolutely impossible to lie or steal in these contracts. Never again will you receive an empty box from E-Bay. Never again will you deal with an unfair judgement of an arbiter. People who you hire from other countries can no longer be late, miss deadlines or come into the job unqualified. And finally your employers must pay you for completed work. Because failure to do so would cost more to the other party. So come aboard the BitBay ship and see what cryptocurrency is really capable of way beyond what you ever imagined!
+
+# DOWNLOADS
+
+# Market Clients
